@@ -1,0 +1,83 @@
+Edit config/config.py to customize system behavior:
+
+python
+# Trading Parameters
+SYMBOLS = ['ETH-USDT', 'BTC-USDT']  # Trading pairs
+TIMEFRAME = '1h'                    # Analysis timeframe
+INITIAL_CAPITAL = 10000            # Starting capital
+
+# Model Configuration
+ENSEMBLE_SIZE = 5                  # Number of models in ensemble
+TRAINING_WINDOW = 1000             # Data points for training
+FORECAST_HORIZON = 5               # Prediction steps ahead
+
+# Risk Management
+MAX_POSITION_SIZE = 0.1           # 10% of portfolio per trade
+STOP_LOSS = 0.02                  # 2% stop loss
+TAKE_PROFIT = 0.04                # 4% take profit
+🎯 Use Cases
+For Quantitative Researchers
+Rapid prototyping of ML trading strategies
+
+Ensemble model development and testing
+
+Feature engineering and selection analysis
+
+For Algorithmic Traders
+Production-ready trading signals
+
+Risk-managed position sizing
+
+Multi-timeframe strategy analysis
+
+For Data Scientists
+Financial time series forecasting
+
+Bayesian optimization examples
+
+Model interpretability and analysis
+
+📈 Example Strategy: Direction-Based Trading
+python
+def direction_based_strategy(predictions, market_data):
+    """
+    Simple strategy based on directional predictions
+    """
+    current_direction = predictions['direction']
+    confidence = predictions['confidence']
+    
+    if confidence > 0.7:  # High confidence threshold
+        if current_direction == 'up':
+            return 'BUY'
+        elif current_direction == 'down':
+            return 'SELL'
+    
+    return 'HOLD'  # Low confidence = no trade
+🔄 Workflow
+Data Collection → Historical market data from BingX API
+
+Feature Engineering → Generate technical indicators and features
+
+Model Training → Ensemble training with Bayesian optimization
+
+Validation → Walk-forward testing on historical data
+
+Backtesting → Strategy performance evaluation
+
+Deployment → Model serving for live trading (optional)
+
+🚨 Risk Disclaimer
+Important: This software is for educational and research purposes only. Past performance does not guarantee future results. Cryptocurrency trading involves substantial risk of loss and is not suitable for every investor. Always backtest strategies thoroughly and understand the risks before trading with real money.
+
+🤝 Contributing
+We welcome contributions from the community! Please see our development guidelines:
+
+Fork the repository
+
+Create a feature branch (git checkout -b feature/amazing-feature)
+
+Commit your changes (git commit -m 'Add amazing feature')
+
+Push to the branch (git push origin feature/amazing-feature)
+
+Open a Pull Request

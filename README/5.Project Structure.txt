@@ -1,0 +1,35 @@
+bingx-ml-trading-system/
+├── src/
+│   ├── api/                    # Exchange API integration
+│   │   ├── bingx_client.py     # BingX REST API client
+│   │   ├── historical_collector.py # Data collection
+│   │   └── main_pipeline.py    # Data pipeline orchestration
+│   ├── database/              # Data persistence layer
+│   │   ├── db_manager.py      # Database operations
+│   │   └── scheduled_updater.py # Automated data updates
+│   ├── models/               # ML models infrastructure
+│   │   ├── model_loader.py    # Model serialization/deserialization
+│   │   ├── predictor.py       # Prediction interface
+│   │   └── trained_models/    # Pre-trained model artifacts
+│   │       ├── modern_20251006_2215_bayesian/  # Best performing models
+│   │       ├── production_20251006_1730/       # Production models
+│   │       └── saved_models/  # Additional model versions
+│   ├── processing/           # Data transformation
+│   │   ├── data_cleaner.py   # Data cleaning and validation
+│   │   └── feature_engineer.py # Feature engineering pipeline
+│   ├── training/            # Model training framework
+│   │   ├── model_trainer.py  # Training orchestration
+│   │   └── bayesian_tuner.py # Hyperparameter optimization
+│   ├── backtesting/         # Strategy testing engine
+│   │   ├── main_backtest.py  # Primary backtesting system
+│   │   ├── profitable_backtest.py # Profit-focused strategies
+│   │   └── enhanced_backtest.py # Advanced backtesting
+│   └── monitoring/          # System monitoring
+│       └── performance_tracker.py # Performance metrics
+├── config/
+│   └── config.py           # Central configuration
+├── scripts/
+│   └── train_model.py      # Training entry point
+├── data/                   # Data storage directory
+├── docs/                   # Documentation
+└── tests/                  # Test suites

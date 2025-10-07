@@ -1,0 +1,8 @@
+🙏 Acknowledgments
+BingX for providing market data API access
+
+Scikit-learn, XGBoost, LightGBM teams for excellent machine learning libraries
+
+Pandas and NumPy communities for data processing tools
+
+Bayesian Optimization researchers for hyperparameter tuning techniques

@@ -1,0 +1,23 @@
+1. Train ML Models
+bash
+python scripts/train_model.py
+This trains ensemble models with Bayesian optimization and saves them to src/models/trained_models/
+
+2. Run Direction-Based Backtesting
+bash
+python src/backtesting/main_backtest.py
+Executes comprehensive backtesting with directional predictions and generates performance reports.
+
+3. Make Predictions
+python
+from src.models.predictor import DirectionPredictor
+from src.models.model_loader import ModelLoader
+
+# Load trained models
+models = ModelLoader.load_ensemble()
+predictor = DirectionPredictor(models)
+
+# Make prediction
+features = get_market_features()  # Your feature extraction
+direction, confidence = predictor.predict(features)
+print(f"Predicted direction: {direction} (confidence: {confidence:.2%})")

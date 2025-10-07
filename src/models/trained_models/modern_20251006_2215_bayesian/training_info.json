@@ -1,0 +1,70 @@
+{
+  "version": "modern_20251006_2215_bayesian",
+  "training_date": "2025-10-06T22:15:35.572481",
+  "feature_count": 134,
+  "models_trained": [
+    "gradient_boosting",
+    "lasso_modern",
+    "ridge_modern",
+    "lgbm_bayesian",
+    "xgb_bayesian",
+    "rf_bayesian"
+  ],
+  "bayesian_models_count": 3,
+  "best_models": {
+    "best_r2": {
+      "name": "lgbm_bayesian",
+      "metrics": {
+        "mse": 1155.8044081975806,
+        "mae": 24.167385856944946,
+        "r2": 0.9738960335855823,
+        "direction_accuracy": 0.47674418604651164,
+        "feature_importance": {
+          "upper_shadow": 288,
+          "volume_ratio": 263,
+          "typical_price": 218,
+          "volume_rolling_std_6": 208,
+          "price_range": 203
+        },
+        "is_bayesian": true
+      },
+      "is_bayesian": true
+    },
+    "best_direction": {
+      "name": "xgb_bayesian",
+      "metrics": {
+        "mse": 4516.161794857403,
+        "mae": 47.5006100230206,
+        "r2": 0.8980020019140804,
+        "direction_accuracy": 0.5,
+        "feature_importance": {
+          "rolling_max_6": 0.9012386202812195,
+          "bb_lower": 0.026825280860066414,
+          "rolling_min_24": 0.020453980192542076,
+          "sma_5": 0.018350502476096153,
+          "typical_price": 0.010173486545681953
+        },
+        "is_bayesian": true
+      },
+      "is_bayesian": true
+    },
+    "best_mae": {
+      "name": "lgbm_bayesian",
+      "metrics": {
+        "mse": 1155.8044081975806,
+        "mae": 24.167385856944946,
+        "r2": 0.9738960335855823,
+        "direction_accuracy": 0.47674418604651164,
+        "feature_importance": {
+          "upper_shadow": 288,
+          "volume_ratio": 263,
+          "typical_price": 218,
+          "volume_rolling_std_6": 208,
+          "price_range": 203
+        },
+        "is_bayesian": true
+      },
+      "is_bayesian": true
+    }
+  }
+}

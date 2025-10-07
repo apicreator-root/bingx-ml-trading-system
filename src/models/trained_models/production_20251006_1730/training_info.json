@@ -1,0 +1,27 @@
+{
+  "version": "production_20251006_1730",
+  "training_date": "2025-10-06T17:30:50.117486",
+  "feature_count": 137,
+  "data_shape": {
+    "X_train": [
+      1726,
+      134
+    ],
+    "X_test": [
+      432,
+      134
+    ],
+    "y_train": [
+      1726
+    ],
+    "y_test": [
+      432
+    ]
+  },
+  "models_trained": [
+    "lasso",
+    "ridge",
+    "lasso_optimized",
+    "ensemble"
+  ]
+}

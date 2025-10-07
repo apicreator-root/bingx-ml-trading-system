@@ -1,0 +1,43 @@
+Machine Learning Architecture
+python
+# Example of ensemble model training
+from src.training.model_trainer import ModelTrainer
+from src.training.bayesian_tuner import BayesianOptimizer
+
+trainer = ModelTrainer()
+optimizer = BayesianOptimizer()
+
+# Train with Bayesian optimization
+models = trainer.train_ensemble(
+    features, 
+    targets,
+    optimizer=optimizer,
+    models=['xgb', 'lgbm', 'rf', 'mlp']
+)
+Feature Engineering Pipeline
+The system generates 50+ features including:
+
+Technical Indicators: RSI, MACD, Bollinger Bands, ATR
+
+Price Action: Support/resistance, breakouts, volatility
+
+Statistical Features: Rolling means, standard deviations
+
+Market Microstructure: Volume profile, order book dynamics
+
+Backtesting Engine
+python
+from src.backtesting.main_backtest import BacktestEngine
+
+engine = BacktestEngine(
+    initial_capital=10000,
+    commission=0.001,  # 0.1% trading commission
+    slippage=0.0005    # 0.05% slippage
+)
+
+results = engine.run_walk_forward_analysis(
+    strategy=direction_based_strategy,
+    data=market_data,
+    window_size=1000,
+    step_size=200
+)

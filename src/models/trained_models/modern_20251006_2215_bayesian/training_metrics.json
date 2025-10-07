@@ -1,0 +1,86 @@
+{
+  "gradient_boosting": {
+    "mse": 2993.217027764258,
+    "mae": 38.452671473772035,
+    "r2": 0.9323978726766851,
+    "direction_accuracy": 0.4813953488372093,
+    "feature_importance": {
+      "vwap": 0.30667605620350685,
+      "typical_price": 0.15971270931599568,
+      "ema_20": 0.07363717252630043,
+      "rolling_mean_24": 0.06339405353153268,
+      "low_lag_2": 0.05871941368960221
+    },
+    "is_bayesian": false
+  },
+  "lasso_modern": {
+    "mse": 1164.2173904749461,
+    "mae": 27.8392612220077,
+    "r2": 0.9737060254793181,
+    "direction_accuracy": 0.4930232558139535,
+    "feature_importance": {
+      "rolling_mean_24": 421.0632681077178,
+      "rolling_max_6": 83.98070603024894,
+      "rolling_min_6": 82.87294115426933,
+      "price_vs_ema_50": 79.46012641412185,
+      "low_lag_1": 59.917193621890306
+    },
+    "is_bayesian": false
+  },
+  "ridge_modern": {
+    "mse": 1191.694803289838,
+    "mae": 28.161638761811076,
+    "r2": 0.9730854451664314,
+    "direction_accuracy": 0.4883720930232558,
+    "feature_importance": {
+      "typical_price": 90.52666820660309,
+      "close_lag_1": 89.82175988306153,
+      "price_vs_ema_50": 84.22739999101627,
+      "rolling_min_6": 74.1672274453009,
+      "rolling_max_6": 73.70580296150447
+    },
+    "is_bayesian": false
+  },
+  "lgbm_bayesian": {
+    "mse": 1155.8044081975806,
+    "mae": 24.167385856944946,
+    "r2": 0.9738960335855823,
+    "direction_accuracy": 0.47674418604651164,
+    "feature_importance": {
+      "upper_shadow": 288,
+      "volume_ratio": 263,
+      "typical_price": 218,
+      "volume_rolling_std_6": 208,
+      "price_range": 203
+    },
+    "is_bayesian": true
+  },
+  "xgb_bayesian": {
+    "mse": 4516.161794857403,
+    "mae": 47.5006100230206,
+    "r2": 0.8980020019140804,
+    "direction_accuracy": 0.5,
+    "feature_importance": {
+      "rolling_max_6": 0.9012386202812195,
+      "bb_lower": 0.026825280860066414,
+      "rolling_min_24": 0.020453980192542076,
+      "sma_5": 0.018350502476096153,
+      "typical_price": 0.010173486545681953
+    },
+    "is_bayesian": true
+  },
+  "rf_bayesian": {
+    "mse": 2541.423869267104,
+    "mae": 35.50575265269762,
+    "r2": 0.9426016695752147,
+    "direction_accuracy": 0.4720930232558139,
+    "feature_importance": {
+      "vwap": 0.19633899584076295,
+      "ema_20": 0.09765706707244687,
+      "typical_price": 0.09677543656138525,
+      "sma_20": 0.06053714108918938,
+      "ema_26": 0.05893966838021375
+    },
+    "is_bayesian": true
+  }
+}

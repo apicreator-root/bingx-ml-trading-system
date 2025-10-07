@@ -1,0 +1,9 @@
+# Install development dependencies
+pip install -r requirements.txt
+pip install black flake8 pytest
+
+# Run tests
+pytest tests/
+
+# Code formatting
+black src/
